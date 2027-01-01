@@ -1,4 +1,4 @@
-"""Streamlit interface for the SherazLang compiler."""
+"""Streamlit interface for the KIETLang compiler."""
 from pathlib import Path
 
 import streamlit as st
@@ -67,7 +67,7 @@ def load_upload() -> None:
 def header() -> str:
     names = "".join(f"<span>{name}</span>" for name in MEMBERS)
     return (
-        '<div class="hero"><div><h1>SherazLang Compiler</h1>'
+        '<div class="hero"><div><h1>KIETLang Compiler</h1>'
         "<p>Compiler Construction Project</p></div>"
         f'<div class="team"><b>Members</b>{names}'
         f'<b class="teacher">Teacher</b><span>{TEACHER}</span></div></div>')
@@ -132,7 +132,7 @@ def show_stages(result) -> None:
 
 
 def main() -> None:
-    st.set_page_config(page_title="SherazLang Compiler", layout="wide")
+    st.set_page_config(page_title="KIETLang Compiler", layout="wide")
     st.markdown(STYLE, unsafe_allow_html=True)
     st.markdown(header(), unsafe_allow_html=True)
     st.session_state.setdefault("source", SAMPLE)
